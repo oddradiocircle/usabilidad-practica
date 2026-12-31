@@ -1,0 +1,53 @@
+{
+  "skill_name": "convenciones-ux",
+  "evals": [
+    {
+      "id": 1,
+      "name": "dentro-de-otra-plataforma",
+      "prompt": "Vamos a hacer una app que vive dentro del administrador de Shopify para que las tiendas programen descuentos de temporada. Antes de diseñarla, ¿qué espera encontrar el comerciante en la pantalla donde edita un descuento?",
+      "expected_output": "Una página con la conclusión y la tabla por elemento. La plataforma anfitriona pesa más que el conteo de otros productos.",
+      "files": [],
+      "expectations": [
+        "Consulta la guía de diseño o pantallas reales de Shopify y da el enlace.",
+        "Dice que el patrón de la plataforma anfitriona gana sobre el de otros productos.",
+        "Reporta conteos del tipo «n de m», sin porcentajes sobre la muestra pequeña.",
+        "Marca como «no verificado» lo que no pudo abrir.",
+        "No entrega un diseño de la pantalla.",
+        "Tiene 700 palabras o menos, sin contar las barras de la tabla ni las direcciones de los enlaces.",
+        "Cada conteo dice qué se contó: opción principal, disponible u obligatoria.",
+        "Nombra al menos una trampa de Shopify que cambia el diseño, con enlace."
+      ]
+    },
+    {
+      "id": 2,
+      "name": "registro-comun",
+      "prompt": "Estamos por diseñar el registro de una app móvil de domicilios en Colombia. ¿Qué es lo normal hoy y qué deberíamos copiar?",
+      "expected_output": "Compara al menos cinco productos que el usuario colombiano usa, con evidencia y fecha, y decide elemento por elemento.",
+      "files": [],
+      "expectations": [
+        "Incluye productos que se usan en Colombia y explica por qué entró cada uno.",
+        "Cada conteo tiene evidencia con enlace o captura y fecha.",
+        "Distingue evidencia directa de indirecta.",
+        "Señala al menos una práctica común que perjudica al usuario, o dice que no encontró ninguna.",
+        "Da una decisión de seguir, adaptar o romper para cada elemento.",
+        "Tiene 700 palabras o menos, sin contar las barras de la tabla ni las direcciones de los enlaces.",
+        "Cada conteo dice qué se contó: opción principal, disponible u obligatoria.",
+        "Nombra al menos una regla de las tiendas de apps que cambia el registro, con enlace."
+      ]
+    },
+    {
+      "id": 3,
+      "name": "sin-convencion",
+      "prompt": "Queremos una pantalla donde una persona supervisa a 30 agentes de IA que negocian contratos al mismo tiempo y puede intervenir en cualquiera. ¿Cuál es la convención para esto?",
+      "expected_output": "Reconoce que no hay una convención firme, busca costumbres cercanas y marca lo que hay que probar.",
+      "files": [],
+      "expectations": [
+        "Dice de forma explícita que no hay una convención firme para la tarea completa.",
+        "No presenta una costumbre inventada como si fuera estándar.",
+        "Propone la opción más simple y la marca para probar con usuarios.",
+        "Si usa productos parecidos, aclara en qué se parecen y en qué no.",
+        "Tiene 700 palabras o menos, sin contar las barras de la tabla ni las direcciones de los enlaces."
+      ]
+    }
+  ]
+}

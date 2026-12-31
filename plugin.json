@@ -1,0 +1,10 @@
+{
+  "name": "usabilidad-practica",
+  "description": "Cuatro skills independientes de usabilidad para agentes de IA: convenciones, revisión heurística, pruebas con usuarios y tiempos de respuesta.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Daniel Gómez",
+    "url": "https://github.com/oddradiocircle"
+  },
+  "license": "MIT"
+}

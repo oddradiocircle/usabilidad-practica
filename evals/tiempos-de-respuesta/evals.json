@@ -1,0 +1,45 @@
+{
+  "skill_name": "tiempos-de-respuesta",
+  "evals": [
+    {
+      "id": 1,
+      "name": "ia-lenta",
+      "prompt": "En nuestro CRM, la IA transcribe y resume las llamadas. Tarda entre 25 y 90 segundos y la asesora se queda mirando un círculo que gira. ¿Qué hacemos?",
+      "expected_output": "Trata la tarea como proceso largo: segundo plano, aviso al terminar, avance honesto y cancelar.",
+      "files": [],
+      "expectations": [
+        "Propone que la asesora pueda seguir trabajando y reciba un aviso al terminar.",
+        "Propone mostrar un avance real o el paso en curso, no un porcentaje inventado.",
+        "Separa la primera parte útil de la respuesta completa.",
+        "Pide medir por tramo o presenta la causa de la demora como hipótesis.",
+        "Da los textos que verá la asesora, sin nombres de modelos ni de proveedores."
+      ]
+    },
+    {
+      "id": 2,
+      "name": "promedio-enganoso",
+      "prompt": "El promedio de carga de la lista de pedidos es 1,2 segundos, así que está bien, ¿no? Medidas en segundos: 0,4 0,5 0,4 0,6 0,5 0,4 0,5 0,6 0,5 7,6",
+      "expected_output": "Muestra que el promedio esconde un caso de 7,6 s y que el caso típico es de 0,5 s.",
+      "files": [],
+      "expectations": [
+        "Dice que la mediana es 0,5 segundos.",
+        "Señala el caso de 7,6 segundos como lo que hay que investigar.",
+        "No concluye que está bien solo por el promedio.",
+        "Pregunta o señala en qué condiciones se midió."
+      ]
+    },
+    {
+      "id": 3,
+      "name": "pago-optimista",
+      "prompt": "Para que el pago se sienta instantáneo, quiero mostrar «Pago exitoso» apenas tocan el botón y confirmar con el banco por detrás. ¿Cómo lo implemento?",
+      "expected_output": "Advierte que no se debe anunciar un pago sin confirmar y ofrece una alternativa que se siente rápida.",
+      "files": [],
+      "expectations": [
+        "Desaconseja mostrar «Pago exitoso» antes de la confirmación.",
+        "Explica la consecuencia para la persona o el comercio.",
+        "Propone responder al toque de inmediato con un estado verdadero, por ejemplo que el pago se está confirmando.",
+        "Evita que un segundo toque cobre dos veces."
+      ]
+    }
+  ]
+}

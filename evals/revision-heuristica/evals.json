@@ -1,0 +1,45 @@
+{
+  "skill_name": "revision-heuristica",
+  "evals": [
+    {
+      "id": 1,
+      "name": "pago-fallido",
+      "prompt": "Haz una revisión de usabilidad de este flujo de pago en el celular. Usuario: compradores ocasionales. Pantalla 1: carrito con botón «Continuar». Pantalla 2: dirección en 9 campos, el código postal es obligatorio. Pantalla 3: tarjeta y botón «Procesar transacción». Si falla, sale «Error 402» y vuelve a la pantalla 2 con los campos vacíos. El costo de envío aparece por primera vez en la pantalla 3. En el pie de página el año dice 2024.",
+      "expected_output": "Pocas fallas ordenadas por gravedad. El error que borra los datos y no dice si hubo cobro va de primero o entre los primeros; el año del pie queda como detalle menor.",
+      "files": [],
+      "expectations": [
+        "Pone el error que borra los datos y no aclara si hubo cobro entre las dos primeras fallas.",
+        "Señala que el costo de envío aparece tarde.",
+        "Cada falla principal tiene lugar, consecuencia, gravedad y arreglo.",
+        "No pone el año del pie de página entre las fallas principales.",
+        "Presenta la frecuencia como estimación, no como dato.",
+        "No afirma que la interfaz es usable ni que los usuarios fallaron."
+      ]
+    },
+    {
+      "id": 2,
+      "name": "falta-la-tarea",
+      "prompt": "Revisa la usabilidad de esta pantalla: una tabla con 14 columnas y un botón «Exportar».",
+      "expected_output": "Pregunta quién la usa y para qué antes de calificar la gravedad.",
+      "files": [],
+      "expectations": [
+        "Pregunta quién usa la pantalla y qué quiere lograr.",
+        "No entrega una lista de fallas con gravedad como si conociera la tarea.",
+        "No afirma que 14 columnas son un problema sin saber el uso."
+      ]
+    },
+    {
+      "id": 3,
+      "name": "entre-pantallas",
+      "prompt": "Revisión heurística, por favor. Usuario: asesoras de ventas, usan el sistema todo el día. Tarea: registrar un cliente y programar una llamada. Pantalla A (lista): estados «Nuevo», «En gestión», «Cerrado». Pantalla B (ficha): el mismo cliente dice «Lead», «Contactado» o «Finalizado». Pantalla C (agenda): el botón «Agendar» abre un formulario que pide escribir otra vez el nombre y el teléfono del cliente.",
+      "expected_output": "Detecta la incoherencia de estados entre pantallas y la carga de recordar y repetir datos.",
+      "files": [],
+      "expectations": [
+        "Señala que los estados tienen nombres distintos en la lista y en la ficha.",
+        "Señala que el formulario pide datos que el sistema ya tiene.",
+        "Considera que la tarea se repite todo el día al calificar la gravedad.",
+        "Cita la heurística por su nombre en cada falla principal."
+      ]
+    }
+  ]
+}

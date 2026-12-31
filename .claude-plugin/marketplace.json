@@ -1,0 +1,52 @@
+{
+  "name": "usabilidad-practica",
+  "owner": {
+    "name": "oddradiocircle"
+  },
+  "metadata": {
+    "description": "Cuatro skills independientes de usabilidad para agentes de IA: convenciones, revisión heurística, pruebas con usuarios y tiempos de respuesta.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "convenciones-ux",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/convenciones-ux"
+      ],
+      "description": "Averigua qué espera encontrar la gente antes de diseñar, con evidencia de productos reales.",
+      "version": "0.1.0"
+    },
+    {
+      "name": "revision-heuristica",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/revision-heuristica"
+      ],
+      "description": "Revisa una interfaz por tareas con las diez heurísticas y entrega las pocas fallas que importan.",
+      "version": "0.1.0"
+    },
+    {
+      "name": "pruebas-con-usuarios",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/pruebas-con-usuarios"
+      ],
+      "description": "Prepara pruebas con pocas personas reales y convierte las sesiones en hallazgos con evidencia.",
+      "version": "0.1.0"
+    },
+    {
+      "name": "tiempos-de-respuesta",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/tiempos-de-respuesta"
+      ],
+      "description": "Pone metas de velocidad por acción, mide en condiciones reales y decide cómo tratar la espera.",
+      "version": "0.1.0"
+    }
+  ]
+}

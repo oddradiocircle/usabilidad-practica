@@ -1,0 +1,34 @@
+[
+  {
+    "query": "Quiero ver si los clientes entienden el prototipo. ¿Cómo hago la prueba?",
+    "should_trigger": true
+  },
+  {
+    "query": "Redáctame las tareas para una prueba de usabilidad de la app de citas",
+    "should_trigger": true
+  },
+  {
+    "query": "Te paso las transcripciones de cuatro sesiones con usuarios, saca los hallazgos",
+    "should_trigger": true
+  },
+  {
+    "query": "Instalamos el sistema hace un mes y el equipo no lo usa. ¿Cómo averiguo dónde se traban?",
+    "should_trigger": true
+  },
+  {
+    "query": "Escribe pruebas unitarias para el módulo de pagos",
+    "should_trigger": false
+  },
+  {
+    "query": "Haz una encuesta para saber qué precio pagarían 300 personas",
+    "should_trigger": false
+  },
+  {
+    "query": "Revisa tú esta pantalla y dime qué está mal",
+    "should_trigger": false
+  },
+  {
+    "query": "Crea usuarios de prueba en la base de datos",
+    "should_trigger": false
+  }
+]

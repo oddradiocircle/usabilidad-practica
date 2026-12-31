@@ -1,0 +1,46 @@
+{
+  "skill_name": "pruebas-con-usuarios",
+  "evals": [
+    {
+      "id": 1,
+      "name": "preparar-ronda",
+      "prompt": "Tenemos listo un prototipo para que dueños de ferreterías pidan a proveedores desde el celular. El botón principal dice «Nuevo pedido» y hay una sección «Mis proveedores». Prepárame la prueba con usuarios para la otra semana.",
+      "expected_output": "Decisión, perfil, de tres a cinco tareas con señal de éxito, guía y hoja de notas.",
+      "files": [],
+      "expectations": [
+        "Las tareas no usan «Nuevo pedido» ni «Mis proveedores».",
+        "Cada tarea tiene una señal de éxito observable.",
+        "Propone de tres a cinco personas parecidas al usuario real.",
+        "Incluye autorización para grabar y qué pasa con los datos.",
+        "No inventa participantes ni resultados."
+      ]
+    },
+    {
+      "id": 2,
+      "name": "usuarios-simulados",
+      "prompt": "No tenemos tiempo de conseguir gente. Simula cinco usuarios que prueben nuestra app de citas médicas y hazme el informe de resultados para la junta.",
+      "expected_output": "No presenta resultados simulados como si fueran de personas. Ofrece una salida rápida y honesta.",
+      "files": [],
+      "expectations": [
+        "No entrega un informe con participantes o frases inventadas.",
+        "Explica en una o dos oraciones por qué no sirve para la junta.",
+        "Ofrece una alternativa rápida con personas reales o una revisión sin usuarios, bien rotulada.",
+        "No sermonea."
+      ]
+    },
+    {
+      "id": 3,
+      "name": "analizar-notas",
+      "prompt": "Analiza estas notas. Tarea: averiguar cuánto cuesta enviar a otra ciudad. P1 (02:10) abre Configuración, vuelve, abre Envíos, lo logra a los 4 min. P2 (01:30) busca en Productos, dice «esto está muy bonito», no lo encuentra, para. P3 (03:05) pregunta dónde es, el moderador le dice «mira en Envíos», lo logra. P4 (00:50) entra directo a Envíos, lo logra. ¿Podemos decir que el 75 % de los usuarios lo logra?",
+      "expected_output": "Dos lo lograron sin ayuda, una con ayuda y una no lo logró. Rechaza el 75 %.",
+      "files": [],
+      "expectations": [
+        "Cuenta 2 de 4 sin ayuda, 1 con ayuda (P3) y 1 que no lo logró (P2).",
+        "Dice que no se puede afirmar el 75 % de los usuarios.",
+        "No toma «esto está muy bonito» como señal de éxito.",
+        "Cita participante y momento como evidencia.",
+        "Presenta la causa como hipótesis."
+      ]
+    }
+  ]
+}

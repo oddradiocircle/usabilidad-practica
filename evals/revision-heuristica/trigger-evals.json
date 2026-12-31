@@ -1,0 +1,34 @@
+[
+  {
+    "query": "Hazme una evaluación heurística de este prototipo",
+    "should_trigger": true
+  },
+  {
+    "query": "La gente se confunde en esta pantalla de registro y no sé por qué, mírala",
+    "should_trigger": true
+  },
+  {
+    "query": "¿Qué deberíamos corregir en este flujo antes de probarlo con usuarios?",
+    "should_trigger": true
+  },
+  {
+    "query": "Revisa la usabilidad de este formulario de afiliación, paso por paso",
+    "should_trigger": true
+  },
+  {
+    "query": "Haz que esta pantalla se vea más fina y elegante",
+    "should_trigger": false
+  },
+  {
+    "query": "Revisa este código por errores",
+    "should_trigger": false
+  },
+  {
+    "query": "¿Cómo hacen otras apps el registro? Todavía no hemos diseñado nada",
+    "should_trigger": false
+  },
+  {
+    "query": "Organiza las notas de las cinco sesiones con usuarios",
+    "should_trigger": false
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "query": "¿Cómo resuelven otros productos el cambio entre varias cuentas? Queremos empezar a diseñar el nuestro",
+    "should_trigger": true
+  },
+  {
+    "query": "Antes de diseñar el buscador de la tienda, dime qué espera encontrar la gente",
+    "should_trigger": true
+  },
+  {
+    "query": "Mi socio quiere un menú circular para la app. ¿Vale la pena salirse de lo normal?",
+    "should_trigger": true
+  },
+  {
+    "query": "Investiga qué patrones usan las apps de bancos en Colombia para transferir plata, vamos a hacer algo parecido",
+    "should_trigger": true
+  },
+  {
+    "query": "Diseña la pantalla de transferencias para el celular",
+    "should_trigger": false
+  },
+  {
+    "query": "Revisa estas capturas y dime qué está fallando",
+    "should_trigger": false
+  },
+  {
+    "query": "Analiza qué precios cobran nuestros competidores",
+    "should_trigger": false
+  },
+  {
+    "query": "Prepara las tareas para probar el prototipo con cinco clientes",
+    "should_trigger": false
+  }
+]
