@@ -4,7 +4,7 @@ Todos los cambios notables de este proyecto se documentan en este archivo.
 
 El formato está basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y el proyecto sigue [Versionado Semántico](https://semver.org/lang/es/).
 
-## [Unreleased]
+## [0.1.0] - 2026-12-31
 
 ### Added
 
@@ -25,4 +25,6 @@ El formato está basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1
 - **tiempos-de-respuesta**, después de la segunda ronda: para saber cada cuánto sale un caso raro, datos de uso real o cientos de mediciones y percentil 95; sin mediciones, tabla de tres columnas. Estas dos reglas no se han probado.
 - **pruebas-con-usuarios**, después de la primera ronda: al pedir la autorización se informa quién responde por los datos, cómo contactarlo y qué derechos tiene la persona; se guarda prueba y se revisa la ley del país. Esta regla no se ha probado.
 - **README** para instalar desde GitHub con `npx skills`, uno solo o los cuatro.
-- Casos de prueba: el caso 1 de **convenciones-ux** usa ahora otro ejemplo. Con ese ejemplo no se ha corrido.
+- Casos de prueba: el caso 1 de **convenciones-ux** cambió de ejemplo después de las rondas. La versión actual no se ha corrido.
+
+[0.1.0]: https://github.com/oddradiocircle/usabilidad-practica/releases/tag/v0.1.0
